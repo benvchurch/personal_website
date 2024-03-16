@@ -10,6 +10,8 @@ math: true
 mermaid: true
 ---
 
+These are a blog-post form of notes I wrote to introduce the machinery and motivate the study of Galois representations.
+
 # Introduction
 
 Considering the importance of Galois groups in number theory and
@@ -31,7 +33,6 @@ between the number theory of field extensions and the geometry of
 algebraic objects.
 
 
-::: trivlist
 Let $G$ be a profinite group and $F$ a topological field. An
 $n$-dimensional representation of $G$ is a continuous homomorphism,
 $$\rho : G \to \mathrm{GL}_{n}(F)$$ If
@@ -39,13 +40,11 @@ $G = G_K = \mathrm{Gal} \small(\bar{K} / K \small)$, the absolute Galois
 group of $K$, then we call such a representation a Galois representation
 and if $F$ is algebraic over $\mathbb{Q}_{\ell}$ then we call it an
 $\ell$-adic Galois representation.
-:::
 
 # Machinery
 
 ## Projective Limits
 
-::: trivlist
 A projective system is a family of objects indexed by a poset $(I, \le)$
 with morphisms $f_{ij} : A_j \to A_i$ when $i \le j$ such that,
 
@@ -66,16 +65,18 @@ $$\varprojlim A_i = \left\{ (a_i)_{I} \in \prod_{i \in I} A_i \: \bigg| \: \fora
 
 Therefore, the projective limit is the set of sequences which reduce
 compatibly under the maps $f$.
-:::
 
 A very important special case is that of a leftward mapping sequence
 where $I = \mathbb{N}$ with the usual order.
 
-::: trivlist
 Given a diagram,
 
-::: center
-:::
+<img align="center" src="https://i.upmath.me/svg/%5Cbegin%7Bcenter%7D%0A%5Cbegin%7Btikzcd%7D%0AA_0%20%26%20A_1%20%5Carrow%5Bl%2C%20%22f_0%22'%5D%20%26%20A_2%20%5Carrow%5Bl%2C%20%22f_1%22'%5D%20%26%20A_3%20%5Carrow%5Bl%2C%20%22f_2%22'%5D%20%26%20%5Ccdots%20%5Carrow%5Bl%2C%20%22f_3%22'%5D%0A%5Cend%7Btikzcd%7D%0A%5Cend%7Bcenter%7D%0A" alt="\begin{center}
+\begin{tikzcd}
+A_0 &amp; A_1 \arrow[l, &quot;f_0&quot;'] &amp; A_2 \arrow[l, &quot;f_1&quot;'] &amp; A_3 \arrow[l, &quot;f_2&quot;'] &amp; \cdots \arrow[l, &quot;f_3&quot;']
+\end{tikzcd}
+\end{center}
+" />
 
 we define the projective limit $\varprojlim A_n$ to be the categorical
 limit of the diagram. Concretely, for groups or modules, we can give the
@@ -383,7 +384,6 @@ $$[\mathbb{Q}(\alpha) : \mathbb{Q}] = \deg{g} = [\mathbb{Q}_{\ell}(\alpha) : \ma
 
 # Galois Representations over $\mathbb{C}$
 
-::: {#lem:no_subgroups_of_nbd .lemma}
 **Lemma 11**. There exists a neighborhood $V$ of $I$ in
 $\mathrm{GL}_{n}(\mathbb{C})$ that contains no nontrivial subgroup.
 :::

@@ -1,5 +1,5 @@
 ---
-title: Walipiri Kinship Relations and Group Theory
+title: Coalgebras, no-Cloning, and Linear Logic
 date: 2021-12-12
 categories: [Mathematics]
 tags: []     # TAG names should always be lowercase
@@ -10,4 +10,6 @@ math: true
 mermaid: true
 
 ---
-DO THIS
+
+
+Symmetric monoidal categories. 
