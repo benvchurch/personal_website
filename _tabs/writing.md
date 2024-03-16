@@ -7,25 +7,34 @@ My [undergraduate thesis](../assets/files/Ben-Church-Senior-Thesis.pdf) on embed
 
 
 
-Papers
+**Papers**
 ======
 My papers in reverse chronological order:
 
-1. Benjamin V Church, Philip Mocz, Jeremiah P Ostriker, *Heating of Milky Way disc stars by dark matter fluctuations in cold dark matter and fuzzy dark matter paradigms*, [Monthly Notices of the Royal Astronomical Society (2019).](https://doi.org/10.1093/mnras/stz534)
+1. Chen, Nathan, Benjamin Church, Lena Ji, and David Stapleton. "The fibering genus of Fano hypersurfaces." [arXiv preprint (2023).](https://arxiv.org/abs/2308.12401)
 
-2. Benjamin V. Church, Henry T. Williams, Jessica C. Mar. *Investigating skewness to understand gene expression heterogeneity in large patient cohorts.* [BMC Bioinformatics 20 (2019).](https://doi.org/10.1186/s12859-019-3252-0)
+2. Chen, Nathan, Benjamin Church, and Feng Hao. "Nowhere vanishing holomorphic one-forms and fibrations over abelian varieties." [arXiv preprint (2023).](https://arxiv.org/abs/2306.15064)
+
+3. Benjamin V Church, Philip Mocz, Jeremiah P Ostriker, *Heating of Milky Way disc stars by dark matter fluctuations in cold dark matter and fuzzy dark matter paradigms*, [Monthly Notices of the Royal Astronomical Society (2019).](https://doi.org/10.1093/mnras/stz534)
+
+4. Benjamin V. Church, Henry T. Williams, Jessica C. Mar. *Investigating skewness to understand gene expression heterogeneity in large patient cohorts.* [BMC Bioinformatics 20 (2019).](https://doi.org/10.1186/s12859-019-3252-0)
 
 
 
-Talks
+**Talks**
 =====
 
-Here are a collection of talks I have given in various contexts.
+Here are some of the talks I have given in various contexts.
 
 Stanford Learning Seminars
 --------------------------
 1. [Jet bundles in enumerative geometry](../assets/files/talks/Jet_Bundles.pdf)
 2. [Artin's Axioms and Infinitesimal Deformation Theory](../assets/files/talks/Artin.pdf)
+3. [Method of Deligne-Illusie](../assets/files/notes/Deligne-Illusie.pdf)
+4. [Bend and Break](../assets/files/notes/Bend-and-Break.pdf)
+5. [Stack of L-parameters](../assets/files/notes/L-params.pdf)
+6. [Variations of Hodge Structures](../assets/files/notes/Hodge.pdf)
+
 
 Just for Fun
 ------------
@@ -61,17 +70,7 @@ Random talks I have given at various splashes (Columbia, MIT, Stanford)
 5. [General Relativity](../assets/files/talks/GR.pdf)
 6. [Liouville Numbers](../assets/files/talks/Liouville.pdf)
 
-Stanford Learning Seminar Notes
-===============================
-
-Here are some notes I have written for the Stanford learning seminars (mostly the AG and number theory seminars).
-
-1. [Method of Deligne-Illusie](../assets/files/notes/Deligne-Illusie.pdf)
-2. [Bend and Break](../assets/files/notes/Bend-and-Break.pdf)
-2. [Stack of L-parameters](../assets/files/notes/L-params.pdf)
-3. [Variations of Hodge Structures](../assets/files/notes/Hodge.pdf)
-
-Class Notes
-===========
+Class Notes and More
+--------------------
 
 I usually live-TeX my notes from classes, seminars, and lectures. You can find them on [github](https://github.com/benvchurch/Notes-LaTeX)

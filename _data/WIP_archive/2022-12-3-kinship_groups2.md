@@ -1,5 +1,5 @@
 ---
-title: Walipiri Kinship Relations, Group Theory, and Reflections on Ethnomathematics
+title: Walipiri Kinship Relations, Group Theory, and Reflections on Ethnomathematics 2
 date: 2021-12-12
 categories: [Mathematics]
 tags: []     # TAG names should always be lowercase
@@ -24,4 +24,4 @@ There are two obvious answers to this question, neither of which do it justice.
 
 Mathematical structuralism
 
-I am devoted to mathematics as a universal human project. 
+I am devoted to mathematics as a universal human project.
