@@ -3,21 +3,27 @@ icon: fas fa-tag
 order: 1
 ---
 
-My [undergraduate thesis](../assets/files/Ben-Church-Senior-Thesis.pdf) on embedding curves in toric surfaces advised by [Aise Johan de Jong](https://math.columbia.edu/~dejong/).
-
-
 
 **Papers**
 ======
 My papers in reverse chronological order:
 
-1. Chen, Nathan, Benjamin Church, Lena Ji, and David Stapleton. "The fibering genus of Fano hypersurfaces." [arXiv preprint (2023).](https://arxiv.org/abs/2308.12401)
+1. **Obstructions to unirationality for product-quotient surfaces over F̄<sub>p</sub>.** [arXiv:2508.14876](https://arxiv.org/abs/2508.14876).
+1. **Appendix to** 'Complex Bott Periodicity in algebraic geometry' by [Hannah Larson](https://math.berkeley.edu/~hlarson/), [Ravi Vakil](https://math.stanford.edu/~vakil/). _In preparation._
+1. **Nowhere vanishing 1-forms on 4-folds.** [arXiv:2504.19006](https://arxiv.org/abs/2504.19006) _Submitted April 2025._
+1. **A non-isotrivial smooth Fano fibration over P<sup>1</sup>** available [here](../assets/files/papers/spinor_slices.pdf) not intended for publication.
+1. **Appendix to** 'K-stability of Thaddeus' moduli of stable bundle pairs on genus two curves' by [Junyan Zhao](https://sites.google.com/uic.edu/jzhao). [arXiv:2412.18064](https://arxiv.org/abs/2412.18064) _Submitted December 2024._
+1. **SL<sub>2</sub>-character varieties of 2-generated groups and failure of weak integrality.** with Francisco García-Cortés. [arXiv:2410.23233](https://arxiv.org/abs/2410.23233) _Submitted October 2024._
+1. **Nowhere vanishing 1-forms on varieties admitting a good minimal model.** [arXiv:2410.22753](https://arxiv.org/abs/2410.22753) _Submitted October 2024._
+1. **Curves on complete intersections and measures of irrationality.** with [Nathan Chen](https://nathanchenmath.github.io/), [Junyan Zhao](https://sites.google.com/uic.edu/jzhao). [arXiv:2406.12101](https://arxiv.org/abs/2406.12101) _Submitted June 2024._
+1. **The fibering genus of Fano hypersurfaces.** with [Nathan Chen](https://nathanchenmath.github.io/), [Lena Ji](https://sites.google.com/view/lenaji), [David Stapleton](https://www.davidstapletonmath.com). [arXiv preprint (2023)](https://arxiv.org/abs/2308.12401)  _Submitted August 2023._
+1. **Nowhere vanishing holomorphic one-forms and fibrations over abelian varieties.** with [Nathan Chen](https://nathanchenmath.github.io/), [Feng Hao](https://math.stanford.edu/~fenghao/). _Advances in Mathematics (to appear)._ [arXiv preprint (2023)](https://arxiv.org/abs/2306.15064)
+1. *Heating of Milky Way disc stars by dark matter fluctuations in cold dark matter and fuzzy dark matter paradigms.* with [Philip Mocz](https://www.astro.princeton.edu/~pmocz/), [Jeremiah P Ostriker](https://web.astro.princeton.edu/people/jeremiah-p-ostriker). [Monthly Notices of the Royal Astronomical Society (2019)](https://doi.org/10.1093/mnras/stz534).
+1. *Investigating skewness to understand gene expression heterogeneity in large patient cohorts.* with [Henry T. Williams](https://www.imperial.ac.uk/people/henry.williams), [Jessica C. Mar](https://www.marlab.org/). [BMC Bioinformatics 20 (2019)](https://doi.org/10.1186/s12859-019-3252-0).
 
-2. Chen, Nathan, Benjamin Church, and Feng Hao. "Nowhere vanishing holomorphic one-forms and fibrations over abelian varieties." [arXiv preprint (2023).](https://arxiv.org/abs/2306.15064)
-
-3. Benjamin V Church, Philip Mocz, Jeremiah P Ostriker, *Heating of Milky Way disc stars by dark matter fluctuations in cold dark matter and fuzzy dark matter paradigms*, [Monthly Notices of the Royal Astronomical Society (2019).](https://doi.org/10.1093/mnras/stz534)
-
-4. Benjamin V. Church, Henry T. Williams, Jessica C. Mar. *Investigating skewness to understand gene expression heterogeneity in large patient cohorts.* [BMC Bioinformatics 20 (2019).](https://doi.org/10.1186/s12859-019-3252-0)
+**Theses**
+======
+My [undergraduate thesis](../assets/files/Ben-Church-Senior-Thesis.pdf) on embedding curves in toric surfaces advised by [Aise Johan de Jong](https://math.columbia.edu/~dejong/).
 
 
 

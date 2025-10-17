@@ -10,7 +10,6 @@ layout:
 # The tabs of sidebar
 tabs:
   # format: <filename_without_extension>: <value>
-  home: Home
   # ADD WRITINGS
   categories: Categories
   tags: Tags
